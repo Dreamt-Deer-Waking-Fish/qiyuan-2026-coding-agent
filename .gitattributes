@@ -1,0 +1,6 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+# The archived problem statement uses Markdown's two-space hard line break.
+*题面.md whitespace=-blank-at-eol
